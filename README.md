@@ -45,33 +45,37 @@ Creative tools and experimental software built around my workflows.
 
 | ID | Project | Description |
 | :--- | :--- | :--- |
-| `001` | **FX Cache** | Effects and creative workflow utility for After Effects |
-| `002` | **FUI Forge** | Interface generation toolkit for After Effects |
+| `001` | **FX Cache** | Workflow optimization utility for After Effects |
+| `002` | **FUI Forge** | Procedural interface generation for After Effects |
 | `003` | **Kombat Director** | Cinematic camera and replay tools for MK1 / MK11 |
-| `004` | **REtrace** | Asset reconstruction, visualization and creative pipelines |
+| `004` | **REtrace** | Game asset reconstruction and visualization toolkit |
+| `005` | **REBridge** | Shader libraries and asset integration for Blender |
+
+---
 
 ---
 
 ### 02 / Profile
 
-Video editor first. Working across cinematic visuals, motion design,
-3D environments and creative software development.
+Video editor first. Exploring the intersection of visual arts,
+sound design and creative technology.
 
 ```text
-ALIAS       YEXATIOUS
-FOCUS       CREATIVE TECHNOLOGY
-DISCIPLINE  MULTIMEDIA
-STATUS      IN DEVELOPMENT
+ALIAS        YEXATIOUS
+BACKGROUND   VIDEO EDITING
+DISCIPLINES  MOTION / 3D / SOUND / DESIGN
+DEVELOPMENT  CREATIVE SOFTWARE & PIPELINES
 ```
 
 ---
 
 ### 03 / Current Focus
 
-- Asset reconstruction and visualization
+- Game asset reconstruction and visualization
 - Procedural creative workflows
-- Cinematic tools and environments
+- Cinematic tools and 3D environments
 - Experimental interface design
+- Sound design and audio production
 
 ---
 

@@ -48,7 +48,7 @@ Creative tools and experimental software built around my workflows.
 | `001` | **FX Cache** | Workflow optimization utility for After Effects |
 | `002` | **FUI Forge** | Procedural interface generation for After Effects |
 | `003` | **Kombat Director** | Cinematic camera and replay tools for MK1 / MK11 |
-| `004` | **REtrace** | Game asset reconstruction and visualization toolkit |
+| `004` | **RETrace** | Game asset reconstruction and visualization toolkit |
 | `005` | **REBridge** | Shader libraries and asset integration for Blender |
 
 ---
